@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>큰요일 시계 개인정보처리방침</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic",
+                 "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.75;
+    font-size: 17px;
+    color: #1a1a1a;
+    background: #ffffff;
+    word-break: keep-all;
+  }
+  h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: -0.02em; }
+  h2 { font-size: 19px; margin: 36px 0 10px; padding-top: 14px; border-top: 1px solid #e5e5e5; letter-spacing: -0.01em; }
+  h3 { font-size: 17px; margin: 20px 0 6px; }
+  .meta { color: #666; font-size: 15px; margin: 0 0 28px; }
+  .lead { background: #fff8d6; border: 1px solid #ffe27a; border-radius: 12px; padding: 16px 18px; margin: 0 0 8px; }
+  .lead strong { display: block; font-size: 18px; margin-bottom: 6px; }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 16px; }
+  th, td { border: 1px solid #ddd; padding: 10px 12px; text-align: left; vertical-align: top; }
+  th { background: #f6f6f6; font-weight: 600; }
+  code { background: #f2f2f2; padding: 1px 5px; border-radius: 4px; font-size: 15px; }
+  .fill { background: #ffe9a8; padding: 1px 4px; border-radius: 4px; font-weight: 600; }
+  footer { margin-top: 44px; color: #666; font-size: 15px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #101012; color: #ececec; }
+    h2 { border-top-color: #2a2a2e; }
+    .meta, footer { color: #a1a1aa; }
+    .lead { background: #262109; border-color: #4a3f0a; }
+    th { background: #1b1b1f; }
+    th, td { border-color: #2f2f35; }
+    code { background: #232327; }
+    .fill { background: #4a3f0a; }
+  }
+</style>
+</head>
+<body>
+
+<h1>큰요일 시계 개인정보처리방침</h1>
+<p class="meta">앱 이름: 큰요일 시계 (BigDayClock) &nbsp;·&nbsp; 패키지 이름: com.suun.bigdayclock<br>
+시행일: 2026년 12월 14일</p>
+
+<div class="lead">
+  <strong>한 줄 요약</strong>
+  큰요일 시계는 <b>어떤 개인정보도 수집하지 않고, 어디로도 보내지 않습니다.</b>
+  인터넷 연결을 사용하지 않는 오프라인 앱이며, 광고·분석 도구·회원가입이 없습니다.
+</div>
+
+<h2>1. 수집하는 개인정보</h2>
+<p>큰요일 시계는 개인정보를 <b>수집하지 않습니다.</b> 구체적으로 다음과 같습니다.</p>
+<ul>
+  <li>이름, 전화번호, 이메일, 주소, 생년월일 등 <b>어떤 개인 식별 정보도 입력받지 않습니다.</b></li>
+  <li>위치, 연락처, 사진, 통화 기록, 문자, 설치된 앱 목록 등 <b>기기 정보에 접근하지 않습니다.</b></li>
+  <li>앱 사용 기록, 접속 기록, 광고 식별자 등 <b>이용 정보를 수집하지 않습니다.</b></li>
+  <li>앱에는 서버가 없으며, 앱이 만든 정보를 <b>외부로 전송하는 기능 자체가 없습니다.</b></li>
+</ul>
+
+<h2>2. 앱이 요청하는 권한과 사용 이유</h2>
+<p>시계 화면을 어르신이 편하게 쓸 수 있도록 아래 권한만 사용합니다. 모든 처리는 <b>휴대폰 안에서만</b> 이루어집니다.</p>
+<table>
+  <tr><th>권한</th><th>사용 이유</th></tr>
+  <tr>
+    <td><code>SYSTEM_ALERT_WINDOW</code><br>(다른 앱 위에 표시)</td>
+    <td>휴대폰 화면을 켤 때 큰 시계 화면이 <b>저절로 나타나도록</b> 하기 위해 사용합니다. 사용자가 설정에서 직접 허용한 경우에만 동작합니다.</td>
+  </tr>
+  <tr>
+    <td><code>FOREGROUND_SERVICE</code><br><code>FOREGROUND_SERVICE_SPECIAL_USE</code></td>
+    <td>화면이 켜질 때 시계를 바로 띄울 수 있도록 <b>대기 상태를 유지</b>하는 데 사용합니다. 이 서비스는 화면 켜짐을 감지하는 것 외에 아무 정보도 다루지 않습니다.</td>
+  </tr>
+  <tr>
+    <td><code>POST_NOTIFICATIONS</code><br>(알림)</td>
+    <td>자동 실행 기능이 켜져 있다는 사실을 위쪽 알림으로 <b>조용히 알려 주기 위해</b> 사용합니다. 알림을 허용하지 않아도 시계 기능은 그대로 동작합니다.</td>
+  </tr>
+  <tr>
+    <td><code>BIND_NOTIFICATION_LISTENER_SERVICE</code><br>(알림 접근 허용 · 사용자가 직접 켬)</td>
+    <td>문자·카카오톡·푸시 <b>알림 때문에 화면이 켜진 경우에는 시계를 띄우지 않기 위해</b> 사용합니다. 알림이 왔다는 <b>시각만</b> 휴대폰 메모리에 잠시 기억하며, <b>알림의 내용·제목·보낸 사람·알림을 보낸 앱 이름은 읽지도 저장하지도 전송하지도 않습니다.</b> 사용자가 이 항목을 허용하지 않으면 아예 동작하지 않습니다.</td>
+  </tr>
+  <tr>
+    <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+    <td>휴대폰을 껐다 켜거나 앱을 업데이트해도 <b>자동 실행 설정이 유지</b>되도록 하기 위해 사용합니다.</td>
+  </tr>
+</table>
+<p>위 권한은 모두 선택 사항이며, 허용하지 않아도 앱 아이콘을 눌러 시계를 보는 기본 기능은 사용할 수 있습니다.</p>
+
+<h2>3. 휴대폰에 저장되는 정보</h2>
+<p>앱은 사용자가 고른 화면 설정만 <b>해당 휴대폰 안에</b> 저장합니다.</p>
+<ul>
+  <li>글자 크기(기본 / 초대형), 초 표시 여부, 화면 밝기</li>
+  <li>화면 켤 때 자동 실행 사용 여부</li>
+  <li>자동 꺼짐 시간(30초 / 1분 / 2분 / 계속 켜짐)</li>
+</ul>
+<p>이 값들은 앱을 삭제하면 함께 사라지며, <b>외부로 전송되지 않습니다.</b>
+알림 감시 기능은 알림이 왔다는 시각 하나만 앱이 켜져 있는 동안 메모리에 두었다가, 휴대폰을 끄거나 앱이 종료되면 함께 사라집니다. 알림의 내용은 어디에도 남지 않습니다.</p>
+
+<h2>4. 제3자 제공 및 광고·분석 도구</h2>
+<ul>
+  <li>개인정보를 수집하지 않으므로 <b>제3자에게 제공하거나 판매하는 정보가 없습니다.</b></li>
+  <li><b>광고가 없습니다.</b> 광고 SDK를 넣지 않았습니다.</li>
+  <li>앱 사용 분석(애널리틱스), 오류 수집(크래시 리포트), 소셜 로그인 등의 <b>외부 서비스를 사용하지 않습니다.</b></li>
+  <li>인터넷 접속 권한(<code>INTERNET</code>)을 요청하지 않습니다.</li>
+</ul>
+
+<h2>5. 아동의 개인정보</h2>
+<p>이 앱은 개인정보를 전혀 수집하지 않으므로, 아동을 포함한 어떤 사용자의 개인정보도 수집·이용·보관하지 않습니다.</p>
+
+<h2>6. 보관 기간과 파기</h2>
+<p>앱이 보관하는 정보는 위 3항의 화면 설정뿐이며, 휴대폰 안에만 저장됩니다. 앱을 삭제하거나 앱 데이터를 지우면 즉시 함께 삭제됩니다. 별도로 보관하는 정보가 없으므로 파기 절차도 없습니다.</p>
+
+<h2>7. 개인정보처리방침의 변경</h2>
+<p>앱 기능이 바뀌어 이 방침의 내용이 달라질 경우, 변경된 방침을 이 페이지에 게시하고 시행일을 함께 표시합니다. 개인정보를 수집하는 방향으로 바뀌는 경우에는 앱 업데이트 안내에서 미리 알려 드립니다.</p>
+
+<h2>8. 문의처</h2>
+<p>이 방침이나 앱의 개인정보 처리에 대해 궁금한 점이 있으시면 아래로 연락해 주세요.</p>
+<ul>
+  <li>개발자: 김수운</li>
+  <li>이메일: <a href="mailto:suun0807@nate.com">suun0807@nate.com</a></li>
+</ul>
+<p class="meta">※ 위 이메일 칸은 Google Play 개발자 계정에 등록한 연락처 이메일로 바꿔 주세요. (스토어-등록-가이드 참고)</p>
+
+<h2>English Summary</h2>
+<p><b>BigDayClock does not collect any personal data.</b> The app has no server, no internet permission, no ads, no analytics and no sign-up. It stores only your display preferences (text size, seconds on/off, brightness, auto-show on screen-on) on your own device; these are deleted when you uninstall the app.</p>
+<p>Permissions are used solely on the device: <code>SYSTEM_ALERT_WINDOW</code> shows the clock over the lock screen when you turn the screen on (only if you allow it), <code>FOREGROUND_SERVICE_SPECIAL_USE</code> keeps the clock ready for that, <code>POST_NOTIFICATIONS</code> shows a quiet notification while auto-show is on, and <code>RECEIVE_BOOT_COMPLETED</code> keeps the setting after a restart.</p>
+<p><b>Notification access (<code>NotificationListenerService</code>), only if you switch it on:</b> it is used for one thing — <b>not to show the clock when the screen was turned on by an incoming notification</b> (a text message, a chat, a push). The app keeps only the <b>time</b> a notification arrived, in memory on your phone; it never reads, stores or transmits notification content, titles, senders, or the name of the app that posted them. Nothing is written to storage or sent anywhere (the app has no internet permission). Turning the switch off stops it completely.</p>
+<p>Contact: 김수운 — <a href="mailto:suun0807@nate.com">suun0807@nate.com</a></p>
+
+<footer>
+  큰요일 시계 (BigDayClock) · com.suun.bigdayclock · 시행일 2026년 12월 14일
+</footer>
+
+</body>
+</html>
