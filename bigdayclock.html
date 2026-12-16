@@ -48,27 +48,41 @@
 
 <h1>큰요일 시계 개인정보처리방침</h1>
 <p class="meta">앱 이름: 큰요일 시계 (BigDayClock) &nbsp;·&nbsp; 패키지 이름: com.suun.bigdayclock<br>
-시행일: 2026년 12월 14일</p>
+시행일: 2026년 12월 14일 (버전 2.0)</p>
 
 <div class="lead">
   <strong>한 줄 요약</strong>
-  큰요일 시계는 <b>어떤 개인정보도 수집하지 않고, 어디로도 보내지 않습니다.</b>
-  인터넷 연결을 사용하지 않는 오프라인 앱이며, 광고·분석 도구·회원가입이 없습니다.
+  큰요일 시계는 <b>회원가입도 서버도 없습니다.</b> 화면 설정은 <b>휴대폰 안에만</b> 저장되고 바깥으로 보내지 않습니다.
+  2.0부터는 앱 운영을 위해 <b>옛날 달력을 닫을 때만</b> Google AdMob 광고가 나오며,
+  이때 <b>광고를 고르고 보여 주기 위해 Google이 기기 정보와 광고 ID를 처리</b>합니다.
+  광고는 <b>전체 이용가(G등급)까지만</b> 요청합니다.
+  <b>알림 접근</b>을 켜 두시더라도 <b>알림의 내용은 읽지도, 저장하지도, 보내지도 않습니다.</b>
 </div>
 
-<h2>1. 수집하는 개인정보</h2>
-<p>큰요일 시계는 개인정보를 <b>수집하지 않습니다.</b> 구체적으로 다음과 같습니다.</p>
+<h2>1. 앱이 직접 수집하는 개인정보</h2>
+<p>큰요일 시계는 <b>이름·전화번호·이메일·주소·생년월일 같은 개인 식별 정보를 입력받지 않습니다.</b>
+계정도 로그인도 없으며, 앱이 만든 정보를 자체 서버로 보내는 기능도 없습니다.</p>
 <ul>
-  <li>이름, 전화번호, 이메일, 주소, 생년월일 등 <b>어떤 개인 식별 정보도 입력받지 않습니다.</b></li>
-  <li>위치, 연락처, 사진, 통화 기록, 문자, 설치된 앱 목록 등 <b>기기 정보에 접근하지 않습니다.</b></li>
-  <li>앱 사용 기록, 접속 기록, 광고 식별자 등 <b>이용 정보를 수집하지 않습니다.</b></li>
-  <li>앱에는 서버가 없으며, 앱이 만든 정보를 <b>외부로 전송하는 기능 자체가 없습니다.</b></li>
+  <li><b>위치, 연락처, 사진, 통화 기록, 문자 내용, 설치된 앱 목록</b> 등에 접근하지 않습니다.</li>
+  <li><b>알림 접근</b>(사용자가 직접 켜는 선택 사항): 알림 때문에 화면이 켜졌는지 가려내는 데만 쓰며,
+      알림이 왔다는 <b>시각 하나만</b> 휴대폰 메모리에 잠시 둡니다. 알림의 <b>내용·제목·보낸 사람·보낸 앱 이름은
+      읽지도 저장하지도 전송하지 않습니다.</b></li>
+  <li>앱 사용 기록, 접속 기록 같은 <b>이용 정보를 자체적으로 수집하지 않습니다.</b></li>
 </ul>
 
 <h2>2. 앱이 요청하는 권한과 사용 이유</h2>
-<p>시계 화면을 어르신이 편하게 쓸 수 있도록 아래 권한만 사용합니다. 모든 처리는 <b>휴대폰 안에서만</b> 이루어집니다.</p>
+<p>시계 화면을 어르신이 편하게 쓰실 수 있도록 아래 권한만 사용합니다.
+아래에 적은 처리는 모두 <b>휴대폰 안에서</b> 이루어지며, 2.0에서 늘어난 인터넷 권한은 <b>광고를 불러올 때만</b> 씁니다.</p>
 <table>
   <tr><th>권한</th><th>사용 이유</th></tr>
+  <tr>
+    <td><code>INTERNET</code><br><code>ACCESS_NETWORK_STATE</code><br><span class="meta">(2.0에서 추가)</span></td>
+    <td>Google AdMob 광고를 불러오는 데만 사용합니다. 네트워크가 없거나 광고를 못 받으면 <b>광고 없이 그대로 동작</b>합니다.</td>
+  </tr>
+  <tr>
+    <td><code>com.google.android.gms.permission.AD_ID</code><br>(광고 ID 접근 — 광고 SDK가 포함)</td>
+    <td>Google 광고 SDK가 광고를 고르고 같은 광고가 반복되지 않게 하는 데 사용합니다. 아래 3항을 참고해 주세요.</td>
+  </tr>
   <tr>
     <td><code>SYSTEM_ALERT_WINDOW</code><br>(다른 앱 위에 표시)</td>
     <td>휴대폰 화면을 켤 때 큰 시계 화면이 <b>저절로 나타나도록</b> 하기 위해 사용합니다. 사용자가 설정에서 직접 허용한 경우에만 동작합니다.</td>
@@ -90,36 +104,77 @@
     <td>휴대폰을 껐다 켜거나 앱을 업데이트해도 <b>자동 실행 설정이 유지</b>되도록 하기 위해 사용합니다.</td>
   </tr>
 </table>
+<p>위 목록 외에 Google 광고 SDK가 스스로 선언해 함께 들어가는 권한(광고 서비스 접근
+<code>ACCESS_ADSERVICES_AD_ID</code>·<code>ACCESS_ADSERVICES_ATTRIBUTION</code>·<code>ACCESS_ADSERVICES_TOPICS</code>,
+<code>WAKE_LOCK</code>)이 있습니다. 모두 <b>광고를 불러오고 광고 성과를 측정하는 데만</b> 쓰이며,
+시계·달력·알림 기능에는 쓰이지 않습니다.</p>
 <p>위 권한은 모두 선택 사항이며, 허용하지 않아도 앱 아이콘을 눌러 시계를 보는 기본 기능은 사용할 수 있습니다.</p>
 
-<h2>3. 휴대폰에 저장되는 정보</h2>
+<h2>3. 광고와 제3자(Google AdMob)</h2>
+<p>큰요일 시계는 무료로 배포되며, 앱 운영을 위해 <b>Google AdMob</b> 광고를 사용합니다.
+광고는 <b>요일·날짜를 3초 꾹 눌러 연 옛날 달력을 ✕ 또는 뒤로가기로 닫을 때만</b> 짧은 전면 광고로 한 번 나옵니다.</p>
+<ul>
+  <li><b>시계 화면과 설정 화면에서는 광고가 나오지 않습니다.</b> (자동 실행으로 뜬 시계도 같습니다)</li>
+  <li>어르신이 지치지 않으시도록 <b>2분에 한 번</b>만 나옵니다. 2분 안에 다시 닫으면 광고 없이 바로 닫힙니다.</li>
+  <li>인터넷이 없거나 광고를 미리 불러오지 못했으면 <b>기다리게 하지 않고 바로</b> 시계로 돌아갑니다.</li>
+  <li>잠금 화면(화면만 켜 둔 상태)에서 달력을 닫을 때는 광고를 띄우지 않습니다.</li>
+</ul>
+<h3>광고를 위해 처리되는 정보</h3>
+<ul>
+  <li><b>광고 ID</b>(Android 광고 ID, 재설정 가능한 식별자)</li>
+  <li>IP 주소, 기기 종류·운영체제·언어·대략적인 지역 같은 <b>기기·접속 정보</b></li>
+  <li>광고 노출·클릭 기록 등 <b>광고 이용 기록</b></li>
+</ul>
+<p>이 정보는 <b>광고 게재, 광고 성과 측정, 부정 클릭 방지</b>를 위해 Google이 처리하며,
+앱 개발자는 개별 사용자를 알아볼 수 있는 정보를 받지 않습니다.
+<b>알림에 관한 어떤 정보도 광고 요청에 쓰이지 않습니다.</b></p>
+<h3>가족·어르신을 위한 설정</h3>
+<ul>
+  <li>앱은 광고 요청 시 <b>최대 광고 콘텐츠 등급을 G(전체 이용가)</b>로 지정합니다.
+    (<code>RequestConfiguration.setMaxAdContentRating(MAX_AD_CONTENT_RATING_G)</code>)</li>
+  <li>따라서 성인용·도박·주류 등 민감한 광고는 요청되지 않습니다.</li>
+</ul>
+<h3>광고를 원하지 않으시면</h3>
+<ul>
+  <li>휴대폰의 <b>인터넷(데이터·와이파이)을 끄면</b> 광고 없이 시계·달력을 그대로 쓰실 수 있습니다.</li>
+  <li>휴대폰 <b>설정 → Google → 광고</b>에서 <b>광고 ID 삭제</b>를 선택하면 맞춤 광고가 아닌 일반 광고가 나옵니다.</li>
+</ul>
+<p>Google의 개인정보 처리에 대한 자세한 내용:
+<a href="https://policies.google.com/privacy">policies.google.com/privacy</a> ·
+<a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></p>
+<p>앱에는 위 광고 SDK 외에 <b>다른 분석 도구·크래시 수집 도구·소셜 로그인은 들어 있지 않습니다.</b></p>
+
+<h2>4. 휴대폰에 저장되는 정보</h2>
 <p>앱은 사용자가 고른 화면 설정만 <b>해당 휴대폰 안에</b> 저장합니다.</p>
 <ul>
   <li>글자 크기(기본 / 초대형), 초 표시 여부, 화면 밝기</li>
   <li>화면 켤 때 자동 실행 사용 여부</li>
   <li>자동 꺼짐 시간(30초 / 1분 / 2분 / 계속 켜짐)</li>
+  <li>달력 광고를 마지막으로 보여 준 시각 (2분 간격을 지키기 위한 값 하나)</li>
 </ul>
 <p>이 값들은 앱을 삭제하면 함께 사라지며, <b>외부로 전송되지 않습니다.</b>
 알림 감시 기능은 알림이 왔다는 시각 하나만 앱이 켜져 있는 동안 메모리에 두었다가, 휴대폰을 끄거나 앱이 종료되면 함께 사라집니다. 알림의 내용은 어디에도 남지 않습니다.</p>
 
-<h2>4. 제3자 제공 및 광고·분석 도구</h2>
-<ul>
-  <li>개인정보를 수집하지 않으므로 <b>제3자에게 제공하거나 판매하는 정보가 없습니다.</b></li>
-  <li><b>광고가 없습니다.</b> 광고 SDK를 넣지 않았습니다.</li>
-  <li>앱 사용 분석(애널리틱스), 오류 수집(크래시 리포트), 소셜 로그인 등의 <b>외부 서비스를 사용하지 않습니다.</b></li>
-  <li>인터넷 접속 권한(<code>INTERNET</code>)을 요청하지 않습니다.</li>
-</ul>
-
 <h2>5. 아동의 개인정보</h2>
-<p>이 앱은 개인정보를 전혀 수집하지 않으므로, 아동을 포함한 어떤 사용자의 개인정보도 수집·이용·보관하지 않습니다.</p>
+<p>이 앱은 아동을 포함한 어떤 사용자의 개인정보도 직접 수집하지 않습니다. 광고 역시 전체 이용가(G) 등급으로만 요청합니다.</p>
 
 <h2>6. 보관 기간과 파기</h2>
-<p>앱이 보관하는 정보는 위 3항의 화면 설정뿐이며, 휴대폰 안에만 저장됩니다. 앱을 삭제하거나 앱 데이터를 지우면 즉시 함께 삭제됩니다. 별도로 보관하는 정보가 없으므로 파기 절차도 없습니다.</p>
+<p>앱이 보관하는 정보는 위 4항의 설정뿐이며, 휴대폰 안에만 저장됩니다. 앱을 삭제하거나 앱 데이터를 지우면 즉시 함께 삭제됩니다.
+개발자가 따로 보관하는 정보는 없으며, 광고 관련 정보의 보관 기간은 Google의 정책을 따릅니다.</p>
 
-<h2>7. 개인정보처리방침의 변경</h2>
-<p>앱 기능이 바뀌어 이 방침의 내용이 달라질 경우, 변경된 방침을 이 페이지에 게시하고 시행일을 함께 표시합니다. 개인정보를 수집하는 방향으로 바뀌는 경우에는 앱 업데이트 안내에서 미리 알려 드립니다.</p>
+<h2>7. 이용자의 권리</h2>
+<ul>
+  <li>앱 데이터를 지우면 저장된 설정이 모두 삭제됩니다.</li>
+  <li>광고 ID는 휴대폰 설정에서 언제든 재설정하거나 삭제할 수 있습니다.</li>
+  <li>알림 접근은 휴대폰 설정에서 언제든 끌 수 있습니다.</li>
+  <li>문의처로 요청하시면 앱에 관련된 정보를 확인해 알려 드립니다.</li>
+</ul>
 
-<h2>8. 문의처</h2>
+<h2>8. 개인정보처리방침의 변경</h2>
+<p>앱 기능이나 광고 방식이 바뀌어 이 방침의 내용이 달라질 경우, 변경된 방침을 이 페이지에 게시하고 시행일을 함께 표시합니다.
+개인정보를 수집하는 방향으로 바뀌는 경우에는 앱 업데이트 안내에서 미리 알려 드립니다.</p>
+
+<h2>9. 문의처</h2>
 <p>이 방침이나 앱의 개인정보 처리에 대해 궁금한 점이 있으시면 아래로 연락해 주세요.</p>
 <ul>
   <li>개발자: 김수운</li>
@@ -127,9 +182,21 @@
 </ul>
 
 <h2>English Summary</h2>
-<p><b>BigDayClock does not collect any personal data.</b> The app has no server, no internet permission, no ads, no analytics and no sign-up. It stores only your display preferences (text size, seconds on/off, brightness, auto-show on screen-on) on your own device; these are deleted when you uninstall the app.</p>
-<p>Permissions are used solely on the device: <code>SYSTEM_ALERT_WINDOW</code> shows the clock over the lock screen when you turn the screen on (only if you allow it), <code>FOREGROUND_SERVICE_SPECIAL_USE</code> keeps the clock ready for that, <code>POST_NOTIFICATIONS</code> shows a quiet notification while auto-show is on, and <code>RECEIVE_BOOT_COMPLETED</code> keeps the setting after a restart.</p>
-<p><b>Notification access (<code>NotificationListenerService</code>), only if you switch it on:</b> it is used for one thing — <b>not to show the clock when the screen was turned on by an incoming notification</b> (a text message, a chat, a push). The app keeps only the <b>time</b> a notification arrived, in memory on your phone; it never reads, stores or transmits notification content, titles, senders, or the name of the app that posted them. Nothing is written to storage or sent anywhere (the app has no internet permission). Turning the switch off stops it completely.</p>
+<p><b>BigDayClock (com.suun.bigdayclock) has no account and no server, and does not collect personal data of its own.</b>
+It stores only your display preferences (text size, seconds on/off, brightness, auto-show on screen-on, auto-off time)
+and one value remembering when a calendar ad was last shown, on your own device; these are deleted when you uninstall the app.</p>
+<p>The app shows ads through <b>Google AdMob</b>: a short full-screen ad may appear <b>only when you close the old wall-calendar screen</b>
+(opened by pressing the weekday or date for 3 seconds), at most once every 2 minutes, and never on the clock or settings screen.
+For ad delivery and measurement, Google may process your <b>advertising ID</b>, IP address, device and connection information,
+and ad interaction data. The app requests <b>G-rated (general audience) ad content only</b>.
+You can reset or delete your advertising ID in Android Settings → Google → Ads, or simply turn off the device's internet connection to see no ads.
+See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+<p>Permissions are used on the device: <code>SYSTEM_ALERT_WINDOW</code> shows the clock over the lock screen when you turn the screen on (only if you allow it),
+<code>FOREGROUND_SERVICE_SPECIAL_USE</code> keeps the clock ready for that, <code>POST_NOTIFICATIONS</code> shows a quiet notification while auto-show is on,
+<code>RECEIVE_BOOT_COMPLETED</code> keeps the setting after a restart, and <code>INTERNET</code>/<code>ACCESS_NETWORK_STATE</code> are used only to load ads.</p>
+<p><b>Notification access (<code>NotificationListenerService</code>), only if you switch it on:</b> it is used for one thing — <b>not to show the clock when the screen was turned on by an incoming notification</b>.
+The app keeps only the <b>time</b> a notification arrived, in memory on your phone; it never reads, stores or transmits notification content, titles, senders, or the name of the app that posted them,
+and notification information is never used for advertising.</p>
 <p>Contact: 김수운 — <a href="mailto:suun0807@nate.com">suun0807@nate.com</a></p>
 
 <footer>
