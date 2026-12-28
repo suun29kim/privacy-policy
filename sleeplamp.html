@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>달빛 수면등 개인정보처리방침</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic",
+                 "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.75;
+    font-size: 17px;
+    color: #1a1a1a;
+    background: #ffffff;
+    word-break: keep-all;
+  }
+  h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: -0.02em; }
+  h2 { font-size: 19px; margin: 36px 0 10px; padding-top: 14px; border-top: 1px solid #e5e5e5; letter-spacing: -0.01em; }
+  h3 { font-size: 17px; margin: 20px 0 6px; }
+  .meta { color: #666; font-size: 15px; margin: 0 0 28px; }
+  .lead { background: #eef6ff; border: 1px solid #bcdcff; border-radius: 12px; padding: 16px 18px; margin: 0 0 8px; }
+  .lead strong { display: block; font-size: 18px; margin-bottom: 6px; }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 16px; }
+  th, td { border: 1px solid #ddd; padding: 10px 12px; text-align: left; vertical-align: top; }
+  th { background: #f6f6f6; font-weight: 600; }
+  code { background: #f2f2f2; padding: 1px 5px; border-radius: 4px; font-size: 15px; }
+  footer { margin-top: 44px; color: #666; font-size: 15px; }
+  a { color: #1b3c8f; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #101012; color: #ececec; }
+    h2 { border-top-color: #2a2a2e; }
+    .meta, footer { color: #a1a1aa; }
+    .lead { background: #0f2238; border-color: #1e4468; }
+    th { background: #1b1b1f; }
+    th, td { border-color: #2f2f35; }
+    code { background: #232327; }
+    a { color: #9db6f0; }
+  }
+</style>
+</head>
+<body>
+
+<h1>달빛 수면등 개인정보처리방침</h1>
+<p class="meta">앱 이름: 달빛 수면등 (Moonlight Sleep Lamp) &nbsp;·&nbsp; 패키지 이름: com.suun.sleeplamp<br>
+시행일: 2026년 12월 28일 (버전 1.1.0 · 원스토어 배포판)</p>
+
+<div class="lead">
+  <strong>한 줄 요약</strong>
+  달빛 수면등은 <b>회원가입도 서버도 없습니다.</b> 고른 설정은 <b>휴대폰 안에만</b> 저장되고
+  바깥으로 보내지 않습니다. 원스토어 배포판은 <b>Unity Ads</b> 광고를 보여 주며, 이때
+  <b>광고를 고르고 보여 주기 위해 Unity Technologies가 기기 정보와 광고 ID를 처리</b>합니다.
+  광고는 <b>설정 화면을 닫을 때만</b> 짧게 한 번 나오며, 최소 60초 간격으로만 보여 줍니다.
+</div>
+
+<h2>1. 앱이 직접 수집하는 개인정보</h2>
+<p>달빛 수면등은 <b>이름·전화번호·이메일·주소·생년월일 같은 개인 식별 정보를 입력받지 않습니다.</b>
+계정도 로그인도 없으며, 앱이 만든 정보를 자체 서버로 보내는 기능도 없습니다.</p>
+<ul>
+  <li><b>설정</b>: 수면등 스타일, 빛 색, 밝기, 볼륨 물리키 역할, 백색소음 종류와 음량, 자동 절전 켜짐/꺼짐,
+      취침 타이머 설정을 <b>휴대폰 안에만</b> 저장합니다. 외부로 전송하지 않습니다.</li>
+  <li>백색소음 4종(빗소리·장작 타는 소리·파도 소리·부드러운 백색소음)은 앱 안에 넣은 음원이라
+      인터넷 연결 없이 재생됩니다.</li>
+  <li>위 설정은 앱을 삭제하거나 앱 데이터를 지우면 함께 사라집니다.</li>
+</ul>
+
+<h2>2. 앱이 요청하는 권한과 사용 이유</h2>
+<p><b>수면등 앱 자체가 추가로 요청하는 권한은 없습니다.</b> 위치·연락처·사진·저장소·마이크 권한을
+요청하지 않습니다.</p>
+<p>다만 원스토어 배포판에는 <b>Unity Ads 광고 SDK</b>가 함께 들어 있어, 아래 권한이 앱에 포함됩니다.
+모두 <b>광고를 불러오고 광고 성과를 측정하는 데만</b> 쓰이며, 수면등의 빛·소리·설정 기능에는 쓰이지 않습니다.</p>
+<table>
+  <tr><th>권한</th><th>사용 이유</th></tr>
+  <tr>
+    <td><code>INTERNET</code><br><code>ACCESS_NETWORK_STATE</code></td>
+    <td>설정 화면을 닫을 때 표시되는 전면 광고(Unity Ads)를 불러오는 데만 사용합니다.
+        네트워크가 없거나 광고를 못 받으면 광고 없이 그대로 동작합니다.</td>
+  </tr>
+  <tr>
+    <td><code>com.google.android.gms.permission.AD_ID</code><br>(광고 ID 접근 — 광고 SDK가 포함)</td>
+    <td>Unity Ads SDK가 광고를 고르고 같은 광고가 반복되지 않게 하는 데 사용합니다. 아래 3항을 참고해 주세요.</td>
+  </tr>
+  <tr>
+    <td><code>android.permission.ACCESS_ADSERVICES_TOPICS</code><br>
+        <code>android.permission.ACCESS_ADSERVICES_ATTRIBUTION</code></td>
+    <td>Android 13 이상에서 광고 SDK가 광고를 고르고 성과를 측정하는 데 사용합니다.</td>
+  </tr>
+  <tr>
+    <td><code>WAKE_LOCK</code><br><code>RECEIVE_BOOT_COMPLETED</code><br><code>FOREGROUND_SERVICE</code></td>
+    <td>Unity Ads SDK와 그 안의 WorkManager가 광고를 불러오고 성과를 측정하는 동안에만 사용합니다.</td>
+  </tr>
+</table>
+
+<h2>3. 광고와 제3자(Unity Ads)</h2>
+<p>달빛 수면등 원스토어 배포판은 무료로 제공되며, 앱 운영을 위해 <b>Unity Ads</b>(Unity Technologies)
+광고를 사용합니다. 사용자가 <b>⚙️ 설정 화면을 닫으면 짧은 전면 광고</b>가 한 번 나올 수 있으며,
+<b>같은 사용자에게 60초 안에 다시 보여 주지 않습니다.</b> 설정을 열 때, 수면등 화면을 볼 때,
+취침 타이머가 끝나 잠드는 순간에는 광고를 보여 주지 않습니다.</p>
+<h3>광고를 위해 처리되는 정보</h3>
+<ul>
+  <li><b>광고 ID</b>(Android 광고 ID, 재설정 가능한 식별자)</li>
+  <li>IP 주소, 기기 종류·운영체제·언어·대략적인 지역 같은 <b>기기·접속 정보</b></li>
+  <li>광고 노출·클릭 기록, 앱 상호작용 등 <b>광고 이용 정보</b></li>
+  <li>비정상 종료 로그·진단 정보(광고 SDK의 안정성 확보를 위한 것)</li>
+</ul>
+<p>이 정보는 <b>광고 게재, 광고 성과 측정, 부정 클릭 방지, 보안 및 규정 준수</b>를 위해
+Unity Technologies가 처리하며, <b>미국(United States)</b>을 비롯한 해외에서 처리될 수 있습니다.
+앱 개발자는 개별 사용자를 알아볼 수 있는 정보를 받지 않습니다.</p>
+<h3>광고 ID를 원하지 않으시면</h3>
+<ul>
+  <li>휴대폰 <b>설정 → Google → 광고</b>에서 <b>광고 ID 삭제</b>를 선택하면 맞춤 광고가 아닌 일반 광고가 나옵니다.</li>
+</ul>
+<p>Unity의 개인정보 처리에 대한 자세한 내용:
+<a href="https://unity.com/legal/privacy-policy">unity.com/legal/privacy-policy</a> ·
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></p>
+<p>앱에는 위 광고 SDK 외에 <b>다른 분석 도구·크래시 수집 도구·소셜 로그인은 들어 있지 않습니다.</b>
+Google AdMob은 원스토어 배포판에 들어 있지 않습니다.
+(Play 스토어 배포용 빌드에는 현재 광고 SDK가 들어 있지 않으며, 나중에 광고가 추가되면 이 방침을 먼저 고칩니다.)</p>
+
+<h2>4. 아동의 개인정보</h2>
+<p>달빛 수면등은 남녀노소 누구나 쓰는 앱이지만, 만 14세 미만 아동을 주 대상으로 하지 않으며
+아동의 개인정보를 알면서 수집하지 않습니다. 보호자께서 아동의 정보가 앱에 남아 있다고 생각되시면
+아래 문의처로 알려 주세요. 확인 후 지체 없이 삭제합니다.</p>
+
+<h2>5. 보관 기간과 파기</h2>
+<p>설정은 <b>휴대폰 안에만</b> 저장됩니다. 앱을 삭제하거나 앱 데이터를 지우면 즉시 함께 삭제되며,
+개발자가 따로 보관하는 정보는 없습니다. 광고 관련 정보의 보관 기간은 Unity의 정책을 따릅니다.</p>
+
+<h2>6. 이용자의 권리</h2>
+<ul>
+  <li>앱 데이터를 지우면 저장된 설정이 모두 삭제됩니다.</li>
+  <li>광고 ID는 휴대폰 설정에서 언제든 재설정하거나 삭제할 수 있습니다.</li>
+  <li>문의처로 요청하시면 앱에 관련된 정보를 확인해 알려 드립니다.</li>
+</ul>
+
+<h2>7. 개인정보처리방침의 변경</h2>
+<p>앱 기능이나 광고 방식이 바뀌어 이 방침의 내용이 달라지면, 변경된 방침을 이 페이지에 게시하고 시행일을 함께 표시합니다.
+중요한 변경은 앱 업데이트 안내에서 미리 알려 드립니다.</p>
+
+<h2>8. 문의처</h2>
+<ul>
+  <li>개발자: 김수운 (Suun Kim)</li>
+  <li>이메일: <a href="mailto:suun0807@nate.com">suun0807@nate.com</a></li>
+</ul>
+
+<h2>English Summary</h2>
+<p><b>Moonlight Sleep Lamp (com.suun.sleeplamp) has no account, no server and no personal-data collection of its own.</b>
+Your lamp style, light color, brightness, volume-key role, white-noise choice and volume, battery-saver setting,
+and sleep-timer setting are stored only on your device and are deleted when you uninstall the app or clear its data.
+The four white noises are built into the app and play offline.</p>
+<p>The ONEstore version shows ads through <b>Unity Ads</b> (Unity Technologies).
+A short full-screen ad may appear <b>only when you close the ⚙️ Settings screen</b>, at most once every 60 seconds;
+no ad is shown while you use the lamp or when the sleep timer closes Settings automatically.
+For ad delivery and measurement, Unity may process your <b>advertising ID</b>, IP address, device and connection
+information, ad interaction data, and crash/diagnostic logs from the ad SDK, and may process this data in the
+<b>United States</b>. You can reset or delete your advertising ID in Android Settings → Google → Ads.
+See <a href="https://unity.com/legal/privacy-policy">Unity's Privacy Policy</a> and
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Game Player and App User Privacy Policy</a>.</p>
+<p>No other analytics, crash-reporting or social-login service is included. Google AdMob is not included in the
+ONEstore build. (The current Play Store build contains no ad SDK; if ads are added later, this policy will be updated first.)</p>
+<p>Contact: 김수운 (Suun Kim) — <a href="mailto:suun0807@nate.com">suun0807@nate.com</a></p>
+
+<footer>
+  달빛 수면등 (Moonlight Sleep Lamp) · com.suun.sleeplamp · 시행일 2026년 12월 28일
+</footer>
+
+</body>
+</html>
